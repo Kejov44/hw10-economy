@@ -163,3 +163,5 @@ print("-" * 42)
 print(f"Items with no buy price       {not_buyable_count:>10,}")
 print(f"Buy price is 4x sell price    {four_times:>10,}")
 print("=" * 42)
+
+# Q4 note: Compare buy and sell prices only when both values are available.
