@@ -165,3 +165,5 @@ print(f"Buy price is 4x sell price    {four_times:>10,}")
 print("=" * 42)
 
 # Q4 note: Compare buy and sell prices only when both values are available.
+
+# Q5 note: Count items with NA buy prices and group them by category.
