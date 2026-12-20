@@ -117,7 +117,7 @@ print(f"Items with both prices: {both_count:,}")
 print(f"Items where buy is exactly 4 times sell: {four_times:,}")
 print(f"Items where sell is higher than buy: {sell_higher:,}")
 print("Most items sell for about one quarter of their buying price.")
-print("This can make buying convenient but selling is not an easy way to earn money.")
+print("This makes buying convenient, but selling is not an easy way to earn money.")
 
 
 # Question 5 - My question:
