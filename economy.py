@@ -167,3 +167,5 @@ print("=" * 42)
 # Q4 note: Compare buy and sell prices only when both values are available.
 
 # Q5 note: Count items with NA buy prices and group them by category.
+
+# Q6 note: Display a compact summary of the main economy findings.
